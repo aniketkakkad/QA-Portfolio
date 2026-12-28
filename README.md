@@ -136,6 +136,7 @@ Explore my documentation and practical knowledge:
 - [Performance Testing - JMeter](Performance-Testing/JMeter-Performance-Testing.md)
 - [Automation Testing - Playwright](Automation-Testing/Playwright-Automation.md)
 - [Security Testing - Burp Suite](Security-Testing/Burp-Suite-Security-Testing.md)
+- [Database Testing](Database-Testing/)
 - [QA Team Management](QA-Leadership/QA-Team-Management.md)
 - [Agile Project Management](Project-Management/Agile-Project-Management.md)
 - [Project Portfolio](Projects/Project-Portfolio.md)
